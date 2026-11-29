@@ -57,8 +57,12 @@ YouTubeとブログで好きなことだったりしています！
 覗いてくれてありがとうございます！気ままに開発してます😊
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=aruru132&show_icons=true&theme=nord&hide_border=true&locale=ja&count_private=true" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=aruru132&layout=compact&theme=nord&hide_border=true&locale=ja&count_private=true" alt="Top Languages" />
+  <a href="https://github.com/stats-organization/github-stats-extended">
+    <img src="./profile/stats.svg" alt="GitHub Stats" height="170" />
+  </a>
+  <a href="https://github.com/stats-organization/github-stats-extended">
+    <img src="./profile/top-langs.svg" alt="Top Languages" height="170" />
+  </a>
 </p>
 
 <br>
