@@ -56,14 +56,8 @@ YouTubeとブログで好きなことだったりしています！
 
 覗いてくれてありがとうございます！気ままに開発してます😊
 
-<p align="center">
-  <a href="https://github.com/stats-organization/github-stats-extended">
-    <img src="./profile/stats.svg" alt="GitHub Stats" height="170" />
-  </a>
-  <a href="https://github.com/stats-organization/github-stats-extended">
-    <img src="./profile/top-langs.svg" alt="Top Languages" height="170" />
-  </a>
-</p>
+[![GitHub Stats](./profile/stats.svg)](https://github.com/stats-organization/github-stats-extended)
+[![Top Languages](./profile/top-langs.svg)](https://github.com/stats-organization/github-stats-extended)
 
 <br>
 
